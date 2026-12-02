@@ -6,6 +6,7 @@ style.css — styling and responsive layout
 Run locally Open index.html in any web browser. 
 
 ## Publish with GitHub Pages 
+
 1.Create a new public repository on GitHub (for example, my-profile-website ).
 2. Upload index.html , style.css , and this README.md to the repository's root. 
 3. Open Settings → Pages. 
